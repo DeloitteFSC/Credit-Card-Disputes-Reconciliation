@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":0,"text":"Full Disputes are performed when the entire amount of a charge needs to be disputed"},{"start":4707,"text":"and it is the only charge."},{"start":6841,"text":"In this example,"},{"start":8149,"text":"we can see that the invoice reflects only one item was ordered."},{"start":11893,"text":"Think of this as if you ordered a computer monitor from a vendor"},{"start":15182,"text":"for $592.28."},{"start":18434,"text":"It is the only item on the receipt."},{"start":22900,"text":"You wait for the item to be delivered."},{"start":25624,"text":"However, you never receive the monitor."},{"start":28496,"text":"It was determined that the vendor shipped the item "},{"start":30788,"text":"and it was delivered to the wrong address. "},{"start":33148,"text":"This is when a full dispute would be required."}]}]};
+    window.globalLoadJsAsset('story_content/66UXOdZGSuB_transcripts.js', JSON.stringify(data));
+})();

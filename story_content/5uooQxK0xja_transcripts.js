@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":396,"text":"Partial Disputes are performed when a portion of a charge is incorrect. "},{"start":4143,"text":"Or if there are items missing from an order, "},{"start":6721,"text":"you’ll want to dispute the charge. "},{"start":9049,"text":"For example,"},{"start":10248,"text":"there is a purchase with items ordered from the same vendor to dispute."},{"start":15957,"text":"Think of this as if you purchased $100 in office supplies,"},{"start":21466,"text":"But, instead of receiving $100 of office supplies,"},{"start":25142,"text":"you only receive $40 of supplies."},{"start":27924,"text":"However, you were charged for the full $100"},{"start":31460,"text":"and you need to dispute the $60 that was not received. "},{"start":35452,"text":"This is when a partial dispute is needed."}]}]};
+    window.globalLoadJsAsset('story_content/5uooQxK0xja_transcripts.js', JSON.stringify(data));
+})();

@@ -1,0 +1,5 @@
+
+(function() {
+    const data = {"transcripts":[{"name":"captions","cues":[{"start":396,"text":"Dispute a Charge on one Alias and Match the Credit from another Alias."},{"start":5511,"text":"An example of this might be disputing a $500.00 charge "},{"start":9049,"text":"because of fraudulent activity. "},{"start":12301,"text":"You contact the vendor for a credit for the erroneous charge, "},{"start":15480,"text":"but they do not credit your account. "},{"start":18357,"text":"When you call the bank, they cancel the original card (Card #1) "},{"start":23470,"text":"and issue you a replacement card (Card #2). "},{"start":28716,"text":"The vendor then credits your account for the disputed $500.00 charge, "},{"start":33896,"text":"however the $500.00 credit appears on your replacement card (Card #2)."},{"start":39076,"text":"You now need to match or reconcile the disputed charge from your original card,"},{"start":43775,"text":"Card #1, to the credit that is appearing on your replacement card,"},{"start":47483,"text":"card #2, and new alias."}]}]};
+    window.globalLoadJsAsset('story_content/5vMrYIwSOEP_transcripts.js', JSON.stringify(data));
+})();
